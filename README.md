@@ -1,4 +1,4 @@
-# Bishkek Restaurant Finder
+# Map Geolocation APP
 
 Небольшое веб-приложение для поиска ресторанов, кафе и фастфуда в Бишкеке. Оно показывает найденные места в списке карточек и на карте, позволяет искать по названию и адресу, фильтровать по типу и радиусу, а также открывать маршрут в Google Maps.
 
@@ -14,8 +14,8 @@
 
 
 ## Ссылки
-[github]()
-[presentation]()
+[github](https://spacejoel09.github.io/web4/)
+[presentation](https://drive.google.com/file/d/1gAZlZ837bJs5DlAZi_ABOXK0kpJfDXaC/view?usp=drive_link)
 [figma](https://www.figma.com/design/GUi5jMos0Ey35OUF96Bs78/Storemapper-Compatible-UI-Kit--Community-?node-id=0-1&p=f&t=BYXoF07TpXNcqGCk-0)
 
 ## Как запустить
